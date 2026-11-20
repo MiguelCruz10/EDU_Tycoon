@@ -68,6 +68,8 @@ object GameState {
         dinero         = presupuestoInicial
         alumnosTotales = 0
         reputacionBonus = 0
+        DecoracionRepository.resetProgress()
+        io.moviles.IPN_Tycoon.engine.CardenasDecoracionAdvisor.reset()
         io.moviles.IPN_Tycoon.engine.BuildingIncomeManager.reiniciar()
     }
 }
