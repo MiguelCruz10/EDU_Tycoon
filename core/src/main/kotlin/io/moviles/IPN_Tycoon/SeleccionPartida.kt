@@ -60,6 +60,7 @@ class SeleccionPartida(game: Main) : BaseScreen(game) {
 
     override fun show() {
         super.show()
+        io.moviles.IPN_Tycoon.engine.AudioManager.iniciarMusicaAmbiental()
         pixelFont = generatePixelFont(24)
 
         val drawable = NinePatchDrawable(NinePatch(buttonTexture, 4, 4, 4, 4))
@@ -88,6 +89,7 @@ class SeleccionPartida(game: Main) : BaseScreen(game) {
                             style = customButtonStyle
                             onChange {
                                 GameState.reset(GameState.DINERO_INICIAL_REAL)
+                                io.moviles.IPN_Tycoon.rival.RivalState.reset()
                                 PropiedadRepository.resetProgress()
                                 val screen = game.getScreen<GameScreen>()
                                 screen.modoCarga = false
