@@ -28,6 +28,7 @@ EDU Tycoon es un juego de gestión tipo *tycoon* ambientado en el Instituto Poli
 |---|---|
 | 🏫 **Campus isométrico** | Recorre un mapa del Politécnico con escuelas como ESCOM, Arquitectura, Biológicas, Bioquímica, el Museo o la Cafetería |
 | 🏗️ **Compra y mejora** | Cada edificio sube de nivel, cambia de aspecto y trae más alumnos |
+| 🫏 **Decoraciones politécnicas** | Instala la Estatua de Cárdenas, el Establo de Burritos Blancos, banderas, canchas o estacionamiento para subir la popularidad y evitar paros estudiantiles |
 | 💰 **Burbujas de ingresos** | Cada edificio produce a su ritmo; toca la burbuja de monedas para cobrar |
 | ⏩ **Control del tiempo** | Juega a 1x, acelera a 2x o pausa el ciclo escolar desde el HUD |
 | ⚖️ **Decisiones** | Donaciones dudosas, patrocinios o una visita de la SEP: cada elección mueve tu dinero y tu reputación |
@@ -100,6 +101,7 @@ Para el entorno, las versiones del build y cómo se publica en Play, consulta [`
 |---|---|
 | [`README_for_IAs/`](README_for_IAs/README.md) | Entorno, estructura del proyecto, publicación en Play y migración a otra PC |
 | [`docs/rival-ia.md`](docs/rival-ia.md) | Diseño del Instituto Rival y del mercado de alumnos |
+| [`docs/decoraciones-ipn.md`](docs/decoraciones-ipn.md) | Catálogo de decoraciones politécnicas, bonos de popularidad y paros estudiantiles |
 | [`docs/pruebas.md`](docs/pruebas.md) | Matrices de pruebas automáticas y manuales |
 | [`docs/evidencia/`](docs/evidencia/) | Registros de texto de las pruebas |
 
